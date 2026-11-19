@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<HTML>
+    <HEAD>
+        <META name="robots" content="noai, noimageai, noindex, noimageindex, nofollow, nosnippet, noarchive"/>
+        <META name="viewport" content="width=device-width"/>
+        <LINK rel="icon" href="/assets/favicon.ico" type="image/x-icon"> 
+        <LINK rel="stylesheet" type="text/css" href="/museum.css"/>
+        <TITLE>Welcome to the Screensaver Museum!</TITLE>
+    </HEAD>
+    <BODY>
+        <!-- Welcome header -->
+        <DIV class="header">
+            <A href="/index.html" style="padding-right:5px; align-self:center;"><IMG src="/assets/toaster.png" alt="A flying toaster facing right." width="48" height="48" style="transform:scaleX(-1)"></A>
+            <DIV style="flex-direction:column; width:100%;">
+                <A>Welcome to the...<BR></A>
+                <A style="font-size:2em;"><I><B>Screensaver Museum</B></I></A>
+            </DIV>
+            <A id="output" style="font-size:0.9em; align-self:flex-end; white-space:nowrap;"></A>
+            <!-- Chooses random phrase for header. TO DO: store outside of html -->
+            <SCRIPT>  
+                const msgs = ['Saving the world one screen at a time.', 'On Mighty Toaster Wings!', 'Traversing the 3D Maze.', 'Screensavers rule :)', 'Where would you like to go today?', 'Screensavers are awesome!', 'The Ultimate Screensaver Collection', 'Save your monitor screen!', 'Hoping for a corner bounce.', 'The Best Classic & Retro Screensavers'];
+                const curMsg = `<SPAN><I>${msgs[Math.floor(Math.random() * msgs.length)]}</I></SPAN>`;
+                const outputElement = document.getElementById("output");
+                outputElement.innerHTML = curMsg;
+            </SCRIPT>  
+        </DIV>
+        <DIV class="content">
+            <!-- Left-hand nav bar (contents and links) -->
+            <DIV style="background-color:#00000095; width:18.75%;">
+                <DIV class="sidenav">
+                    <A href="/index.html" style="padding-top:0px;">Home</A>
+                    <A href="/articles.html">Articles</A>
+                    <P>Exhibits&emsp;&#9660;</P>
+                    <A class="sublink" href="/timeline.html">&emsp;Timeline</A>
+                    <A class="sublink" href="/notables.html">&emsp;Notable Screensavers</A>
+                    <A class="sublink" href="/collection.html">&emsp;In the Collection</A>
+                    <P>About&emsp;&#9660;</P>
+                    <A class="sublink" href="/about.html">&emsp;About the Project</A>
+                    <A class="sublink" href="/faqs.html">&emsp;FAQs</A>
+                    <DIV class="linkicons">
+                        <A href="https://bsky.app/profile/screensavermuseum.neocities.org" target="_blank" rel="noopener noreferrer"><IMG src="/assets/bskylogo.png" alt="The Bluesky logo." width="32" height="32"></A>
+                        <A href="https://www.youtube.com/@ScreensaverMuseum" target="_blank" rel="noopener noreferrer"><IMG src="/assets/ytlogo.png" alt="The YouTube logo." width="32" height="32"></A>
+                        <A href="https://archive.org/details/@screensaver_museum" target="_blank" rel="noopener noreferrer"><IMG src="/assets/archivelogo.png" alt="The Internet Archive logo." width="32" height="32"></A>
+                    </DIV>
+                </DIV>    
+            </DIV>
+            <!-- Main section where page content goes -->
+            <DIV class="main">
+                <DIV class="arthead">
+                   <IMG src="/assets/articles/frontpage.png" alt="A screenshot of the Screensaver Museum front page as of November 18, 2026." class="headimg">
+                </DIV>
+                <H1 style="margin:5px;">Welcome to the Screensaver Museum!</H1>
+                <P style="margin:0px;">November 13, 2026</P>
+                <P style="font-size:0.9em; margin-top:2px;"><I>Staff</I></P>
+                <HR class="listborder">
+                <P style="margin-top:5%;">&emsp;Let me be the first to welcome you to the Screensaver Museum! This website front-end for the Museum has been a long time coming and I hope it's worth the wait!</P>
+                <P>&emsp;The first stage of this project, as some of you may be aware, was the <A href="/sotdarchive.html"><I>Screensaver of the Day</I></A> project, where daily posts showcased screensavers recorded personally from the collection. While it was never intended to be the full extent of the project, it was heartwarming to see the positive response to it.</P>
+                <P>&emsp;This website and the debut of <I>"the Screensaver Museum"</I> represent the next step in the evolution of this project. There is now a location where articles, news, and history can be collated in one location.</P>
+                <P>&emsp;While this certainly doesn't mark the end of the project (far from it in fact, check the <A href="/faqs.html#futureproj">FAQs</A> to learn more), I did want to introduce you to the contents of this next phase to help maximize your enjoyment of it.</P>
+                <BR>
+                <H3><A href="/index.html">Home Page</A> and Sidebars</H3>
+                <P>&emsp;The front page of the site (see sample image in article header) acts as a welcome as one might expect. There you will find links to the most recent articles from the project, some stats about the progress of the project, as well as friendly buttons that introduce you to our musuem exhibits!</P>
+                <P>&emsp;You'll also notice the two sidebars: the navigation bar to the left and the Screensaver of the Day bar to the right. The navigation bar, as the name suggests, takes you to the various pages of the website and also offers links to our various social media pages. The Screensaver of the Day bar showcases today's randomly selected screensaver from those already included in the project. These bars will be present on every page.</P>
+                <H3><A href="/articles.html">Articles</A></H3>
+                <P>&emsp;On this page you will be able to find all of the articles/news pieces that have been written for the project. Articles will be ordered going from most recent to oldest. Each article listing will also contain a little blurb about its content.</P>
+                <H3>Exhibits</H3>
+                <P>&emsp;The crown jewels of any museum are its exhibits. Our exhibits (currently a work in progress) are no different. There are many of these in the works and I hope that you look forward to each of their unique and interesting ideas!</P>
+                <H3>About</H3>
+                <P>&emsp;Last but not least, we have the two informational pages. The first provides info about the project, additional links to our social media presences, how to contact us, and credits for the site. The second is a handy list of potential questions patrons may have about any aspect of the Museum.</P>
+                <BR>
+                <P>&emsp;Everything should be pretty self explanatory, but I still wanted to give a quick rundown of most of what you are bound to experience here. A few easter eggs have been hidden throughout the site with more sure to come in the future, so be on the lookout for those! And once again let me be the first to welcome you to <B>the Screensaver Museum</B>! </P>
+                <!--
+                <BR>
+                <BR>
+                <P style="font-size:0.9em"><I>Article updated on XX-XX-XX because</I></P>
+                -->
+            </DIV>
+            <!-- Right-hand sidebar (SOTD and archive link) -->
+            <DIV style="width:18.75%; background-color:#00000095;">
+                <DIV style="position:-webkit-sticky; position:sticky; top:0%;">
+                    <H3 style="padding:8px; padding-top:14px; margin:0px;">Screensaver of the Day!</H3>
+                    <!-- Embeds latest screensaver of the day bluesky post -->
+                    <SCRIPT type="module" src="https://cdn.jsdelivr.net/npm/bsky-embed/dist/bsky-embed.es.js" async></SCRIPT>
+                    <BSKY-EMBED username="screensavermuseum.neocities.org" filter="posts_with_video" mode="dark" limit="1" custom-styles-file="/bskyembed.css"></BSKY-EMBED>
+                    <P style="font-size:0.75em; padding-left:8px;"><A href="/sotdarchive.html" style="color:#e0e0e0; text-align:right;"><I>Archive</I></A></P>
+                </DIV>
+            </DIV>
+        </DIV>
+        <!-- Visitor counter -->
+        <DIV class="viscount">
+            <IFRAME src="https://404city.neocities.org/widget/visitorCounterV6?sitename=screensavermuseum&css=https://screensavermuseum.neocities.org/museum.css&digits=6" width="300" height="100" frameborder="0" scrolling="no"></IFRAME>
+        </DIV>
+    </BODY>
+</HTML>

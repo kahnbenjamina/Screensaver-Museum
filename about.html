@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<HTML>
+    <HEAD>
+        <META name="robots" content="noai, noimageai, noindex, noimageindex, nofollow, nosnippet, noarchive"/>
+        <META name="viewport" content="width=device-width"/>
+        <LINK rel="icon" href="/assets/favicon.ico" type="image/x-icon"> 
+        <LINK rel="stylesheet" type="text/css" href="/museum.css"/>
+        <TITLE>About the Screensaver Museum</TITLE>
+    </HEAD>
+    <BODY>
+        <!-- Welcome header -->
+        <DIV class="header">
+            <A href="/index.html" style="padding-right:5px; align-self:center;"><IMG src="/assets/toaster.png" alt="A flying toaster facing right." width="48" height="48" style="transform:scaleX(-1)"></A>
+            <DIV style="flex-direction:column; width:100%;">
+                <A>Welcome to the...<BR></A>
+                <A style="font-size:2em;"><I><B>Screensaver Museum</B></I></A>
+            </DIV>
+            <A id="output" style="font-size:0.9em; align-self:flex-end; white-space:nowrap;"></A>
+            <!-- Chooses random phrase for header. TO DO: store outside of html -->
+            <SCRIPT>  
+                const msgs = ['Saving the world one screen at a time.', 'On Mighty Toaster Wings!', 'Traversing the 3D Maze.', 'Screensavers rule :)', 'Where would you like to go today?', 'Screensavers are awesome!', 'The Ultimate Screensaver Collection', 'Save your monitor screen!', 'Hoping for a corner bounce.', 'The Best Classic & Retro Screensavers'];
+                const curMsg = `<SPAN><I>${msgs[Math.floor(Math.random() * msgs.length)]}</I></SPAN>`;
+                const outputElement = document.getElementById("output");
+                outputElement.innerHTML = curMsg;
+            </SCRIPT>  
+        </DIV>
+        <DIV class="content">
+            <!-- Left-hand nav bar (contents and links) -->
+            <DIV style="background-color:#00000095; width:18.75%;">
+                <DIV class="sidenav">
+                    <A href="/index.html" style="padding-top:0px;">Home</A>
+                    <A href="/articles.html">Articles</A>
+                    <P>Exhibits&emsp;&#9660;</P>
+                    <A class="sublink" href="/timeline.html">&emsp;Timeline</A>
+                    <A class="sublink" href="/notables.html">&emsp;Notable Screensavers</A>
+                    <A class="sublink" href="/collection.html">&emsp;In the Collection</A>
+                    <P>About&emsp;&#9660;</P>
+                    <A class="sublink" href="/about.html">&emsp;About the Project</A>
+                    <A class="sublink" href="/faqs.html">&emsp;FAQs</A>
+                    <DIV class="linkicons">
+                        <A href="https://bsky.app/profile/screensavermuseum.neocities.org" target="_blank" rel="noopener noreferrer"><IMG src="/assets/bskylogo.png" alt="The Bluesky logo." width="32" height="32"></A>
+                        <A href="https://www.youtube.com/@ScreensaverMuseum" target="_blank" rel="noopener noreferrer"><IMG src="/assets/ytlogo.png" alt="The YouTube logo." width="32" height="32"></A>
+                        <A href="https://archive.org/details/@screensaver_museum" target="_blank" rel="noopener noreferrer"><IMG src="/assets/archivelogo.png" alt="The Internet Archive logo." width="32" height="32"></A>
+                    </DIV>
+                </DIV>    
+            </DIV>
+            <!-- Main section where page content goes -->
+            <DIV class="main">
+                <H1>About the Screensaver Museum</H1>
+                <HR>
+                <DIV>
+                    <IMG src="/assets/icon.png" alt="Circular logo with a flying toaster in the middle. Around the outside says 'Got burn-in?' on the top and 'Try a screensaver!' on the bottom." style="float:right;" height="150px;">
+                    <P>The Screensaver Museum is a project dedicated to all things screensavers. From education and exhibition to archiving and researching, the project aims to create a space for the preservation of these relics from our past and present.</P>
+                    <P>The project was started in 2025 as a personal passion project and has since expanded into the "museum" you see here.</P>
+                    <P>For more information, please check out the project's <A href="/faqs.html">FAQs</A>.</P>
+                    <P style="font-size:0.9em;"><I>No AI was used in any part of the project.</I></P>
+                <BR>
+                </DIV>
+                <H2 id="contact">Contact</H2>
+                <P>The main point of contact for the project is through email at <A href="mailto:screensavermuseum@gmail.com"><I>screensavermuseum@gmail.com</I></A>.</P>
+                <P>The <A href="https://bsky.app/profile/screensavermuseum.neocities.org"><I>Bluesky account</I></A> also accepts Direct Messages, but it is less closely monitored.</P>
+                <P>Feel free to reach out any time for any reason, just please know responses may not be immediate as this is a solo project.</P>
+                <BR>
+                <H2 id="links">Links</H2>
+                <P>These sites, along with this one, are the only official locations where the museum is being hosted. Other sites may be considered in the future, but any site not listed here is unofficial.</P>
+                <P>You can find these links at any time from their icons on the left-hand sidebar on desktop.</P>
+                <H3><A href="https://bsky.app/profile/screensavermuseum.neocities.org" target="_blank" rel="noopener noreferrer">Bluesky</A></H3>
+                <P>The Bluesky account is the project's main form of social media. It is the primary home of the Screensaver of the Day program where each day a randomly selected screensaver is posted. It also is a space where large updates are shared.</P>
+                <H3><A href="https://www.youtube.com/@ScreensaverMuseum" target="_blank" rel="noopener noreferrer">YouTube</A></H3>
+                <P>The YouTube account acts as a repository/archive of every screensaver recorded for this project. All screensavers are uploaded there and sorted by their associated product for posterity.</P>
+                <H3><A href="https://archive.org/details/@screensaver_museum" target="_blank" rel="noopener noreferrer">Internet Archive</A></H3>
+                <P>As more and more screensavers are added to the project, those which were not previously archived will be uploaded here so that anyone interested can experience them for themselves.</P>
+                <BR>
+                <H2>Credits</H2>
+                <P>Site background taken from a screenshot of the Windows default Starfield screensaver.</P>
+                <P>Toaster iconography taken from the files of After Dark Deluxe.</P>
+                <P>Bluesky post embedding functionality taken from <A href="https://github.com/Vincenius/bsky-embed" target="_blank" rel="noopener noreferrer">Vincenius's <I>bsky-embed</I></A> project.</P>
+                <P>Visitor counter functionality taken from <A href="https://404city.neocities.org/widgets/visitor-counter" target="_blank" rel="noopener noreferrer">404City's <I>Visitor Counter Widget</I></A> project.</P>
+                <P>Heavy inspiration for the <A href="/faqs.html">FAQ page</A> layout taken from XScreenSaver's <A href="https://www.jwz.org/xscreensaver/faq.html" target="_blank" rel="noopener noreferrer">FAQ page</A>.</P>
+                <P>MIDI player functionality taken from <A href="https://github.com/cifkao/html-midi-player" target="_blank" rel="noopener noreferrer"> cifako's <I>html-midi-player</I></A> project.
+                   The sound font was taken from <A href="https://musical-artifacts.com/artifacts/686" target="_blank" rel="noopener noreferrer">Lithalean's <I>Jazz Kit (EKS)</I></A>.
+                   The song itself is <A href="https://youtu.be/FLmCFNYvkyY" target="_blank" rel="noopener noreferrer">Ludwig's Boogie</A> from Killer Tracks's  KT 5 - Hi-Tech - Volume 1 album, which was used in a popular <A href="https://youtu.be/Jij5Nzh2Sj4" target="_blank" rel="noopener noreferrer">Windows 98 commercial</A>.
+                   The MIDI version was created by <A href="https://youtu.be/HebwZid2RtQ" target="_blank" rel="noopener noreferrer">Nat23</A> on YouTube.
+                </P>
+                <P>Clipart icons for exhibits on the front page taken from Art Parts Font Haus CD-ROM volumes 2 and 3.</P>
+                <P>Any sources and images in exhibits or articles will be included in the pages themselves.</P>
+                <HR>
+                <P style="padding-top:3px; font-size:0.9rem;">Last updated: <B>November 17, 2026</B>.</P>
+            </DIV>
+            <!-- Right-hand sidebar (SOTD and archive link) -->
+            <DIV style="width:18.75%; background-color:#00000095;">
+                <DIV style="position:-webkit-sticky; position:sticky; top:0%;">
+                    <H3 style="padding:8px; padding-top:14px; margin:0px;">Screensaver of the Day!</H3>
+                    <!-- Embeds latest screensaver of the day bluesky post -->
+                    <SCRIPT type="module" src="https://cdn.jsdelivr.net/npm/bsky-embed/dist/bsky-embed.es.js" async></SCRIPT>
+                    <BSKY-EMBED username="screensavermuseum.neocities.org" filter="posts_with_video" mode="dark" limit="1" custom-styles-file="/bskyembed.css"></BSKY-EMBED>
+                    <P style="font-size:0.75em; padding-left:8px;"><A href="/sotdarchive.html" style="color:#e0e0e0; text-align:right;"><I>Archive</I></A></P>
+                </DIV>
+            </DIV>
+        </DIV>
+        <!-- Visitor counter -->
+        <DIV class="viscount">
+            <IFRAME src="https://404city.neocities.org/widget/visitorCounterV6?sitename=screensavermuseum&css=https://screensavermuseum.neocities.org/museum.css&digits=6" width="300" height="100" frameborder="0" scrolling="no"></IFRAME>
+        </DIV>
+    </BODY>
+</HTML>
