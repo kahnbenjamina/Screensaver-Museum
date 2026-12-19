@@ -1,27 +1,246 @@
 body { font-family: 'Courier New', Courier, monospace;
+       font-size: 1rem;
        color: #e0e0e0;
        background-image: url("assets/starfield4k.png"); 
        background-size: 100%; }
 
-/* header */
-.header { width: 80%;
-          margin: auto;
-          padding-bottom: 8px;
-          display: flex;
-          flex-direction: row;
-          align-items: start; }
 
-/* all three columns */
-.content { width: 80%;
-           margin: auto;
-           background-color: #1f1f1f95;
-           display: flex;
-           flex-direction: row;
-           justify-content: space-between;
-           align-items: stretch;
-           border-radius: 25px; }
+/* desktop */
+@media only screen and (min-width: 1025px) {
+     /* header */
+     .header { width: 80%;
+               margin: auto;
+               padding-bottom: 0.5vh;
+               display: flex;
+               flex-direction: row;
+               align-items: start; }
 
-h1 { text-align: center; }
+     /* mobile nav */
+     .topbar { display: none; }
+
+     .topnav { display: none; }
+
+     /* main */
+     .content { width: 80%;
+                margin: auto;
+                background-color: #1f1f1f95;
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: stretch;
+                border-radius: 2vw; }
+     
+     /* sidebar (left) menu */
+     .sidenav { position: -webkit-sticky;
+                position: sticky;
+                z-index: 1;
+                top: 0%;
+                overflow-x: hidden;
+                flex: auto;
+                padding-top: 2.5vh; }
+
+     .sidenav a, .sidenav a:link, .sidenav a:visited, .sidenav p { padding: 6px 8px 6px 16px;
+                                                                   text-decoration: none;
+                                                                   font-size: 1.5rem;
+                                                                   color: #e0e0e0;
+                                                                   display: block; }
+
+     .sidenav p { margin: 0px; }
+
+     .sidenav a:hover { color: #e0e0e0;
+                        font-size: 2rem; }
+
+     .sidenav .sublink { font-size: 1.25rem; }
+
+     .sidenav .sublink:hover { font-size: 1.67rem; }
+
+     .linkicons { display: flex;
+                  flex-direction: row;
+                  justify-content: center;
+                  padding-top: 2vh; }
+
+     .sidebar { background-color: #00000095; 
+                width: 18.75%; }
+          
+     /* center (main) column */
+     .main { width: 62.5%;
+             margin: auto;
+             margin-top: 0px;
+             margin-bottom: 0px;
+             border-left: 1px solid;
+             border-right: 1px solid;
+             padding-left: 0.5vw;
+             padding-right: 0.5vw;
+             min-height: 79vh; /* min height to show content through entire page with no scroll, likely never to come up in practice */ }
+
+     /* timeline */
+     .tlyear {
+     position: sticky;
+	top: 5.5vh;
+     font-weight: bold;
+     font-size: 2rem;
+     z-index: 0; }
+}
+
+/* tablet */
+@media only screen and (max-width: 1024px) and (min-width: 769px) {
+     /* header */
+     .header { width: 95%;
+               margin: auto;
+               padding-bottom: 0.5vh;
+               display: flex;
+               flex-direction: row;
+               align-items: start; }
+
+     /* mobile nav */
+     .topbar { display: none; }
+
+     .topnav { display: none; }
+
+     /* main */
+     .content { width: 95%;
+                margin: auto;
+                background-color: #1f1f1f95;
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: stretch;
+                border-radius: 2vw; }
+     
+     /* sidebar (left) menu */
+     .sidenav { position: -webkit-sticky;
+                position: sticky;
+                z-index: 1;
+                top: 0%;
+                overflow-x: hidden;
+                flex: auto;
+                padding-top: 2.5vh; }
+
+     .sidenav a, .sidenav a:link, .sidenav a:visited, .sidenav p { padding: 6px 8px 6px 16px;
+                                                                   text-decoration: none;
+                                                                   font-size: 1.5rem;
+                                                                   color: #e0e0e0;
+                                                                   display: block; }
+
+     .sidenav p { margin: 0px; }
+
+     .sidenav a:hover { color: #e0e0e0;
+                        font-size: 2rem; }
+
+     .sidenav .sublink { font-size: 1.25rem; }
+
+     .sidenav .sublink:hover { font-size: 1.67rem; }
+
+     .linkicons { display: flex;
+                  flex-direction: row;
+                  justify-content: center;
+                  padding-top: 2vh; }
+
+     .sidebar { background-color: #00000095; 
+                width: 18.75%; }
+
+     /* center (main) column */
+     .main { width: 62.5%;
+             margin: auto;
+             margin-top: 0px;
+             margin-bottom: 0px;
+             border-left: 1px solid;
+             border-right: 1px solid;
+             padding-left: 0.5vw;
+             padding-right: 0.5vw;
+             min-height: 79vh; /* min height to show content through entire page with no scroll, likely never to come up in practice */ }
+
+     /* timeline */
+     .tlyear {
+     position: sticky;
+	top: 5.5vh;
+     font-weight: bold;
+     font-size: 1.75rem;
+     z-index: 0; }
+}
+
+/* mobile */
+@media only screen and (max-width: 768px) {
+     /* header */
+     .header { display: none; }
+
+     /* mobile header */
+     .topbar { display: flex;
+               flex-direction: row;
+               position: fixed;
+               z-index: 1;
+               justify-content: space-between;
+               align-items: center;
+               top: 0;
+               left: 0;
+               background-color: #0b0b0b;
+               width: 100%;
+               margin: 0px;
+               height: 5vh; }
+
+     /* top nav bar (opens from side) */
+     .topnav { height: 100%;
+               width: 0;
+               position: fixed;
+               z-index: 1;
+               top: 0;
+               left: 0;
+               background-color: #0b0b0b;
+               overflow-x: hidden;
+               transition: 0.5s;
+               padding-top: 0; }
+
+     .topnav a, .topnav a:link, .topnav a:visited,  .topnav p { padding: 6px 8px 6px 16px;
+                                                                text-decoration: none;
+                                                                font-size: 1.5rem;
+                                                                color: #e0e0e0;
+                                                                display: block; }
+
+     .topnav p { margin: 0px; }
+
+     .topnav .sublink { font-size: 1.25rem; }
+
+     .linkicons { display: flex;
+                  flex-direction: row;
+                  justify-content: center;
+                  padding-top: 2vh; }
+
+     /* main */
+     .content { width: 95%;
+                margin: auto;
+                margin-top:6vh;
+                background-color: #1f1f1f95;
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: stretch;
+                border-radius: 2vw; }
+
+     /* sidebar (left) menu */
+     .sidenav { display: none; }
+     
+     .sidebar { display: none; }
+
+     /* center (main) column */
+     .main { width: 95%;
+             margin: auto;
+             margin-top: 0px;
+             margin-bottom: 0px;
+             padding-left: 0.5vw;
+             padding-right: 0.5vw;
+             min-height: 79vh; /* min height to show content through entire page with no scroll, likely never to come up in practice */}
+     
+     /* timeline */
+     .tlyear {
+     position: sticky;
+	top: 5.5vh;
+     font-weight: bold;
+     font-size: 1.5rem;
+     z-index: 0; }
+}
+
+h1 { text-align: center;
+     margin-top: 2.5vh; }
 
 hr { background: #e0e0e0;
      height: 1px;
@@ -44,45 +263,6 @@ a:visited { color: #7022B5; }
               background-color: transparent;
               width: 90%; }
 
-/* center (main) column */
-.main { width: 62.5%;
-        margin: auto;
-        margin-top: 0px;
-        margin-bottom: 0px;
-        border-left: 1px solid;
-        border-right: 1px solid;
-        padding-left: 0.5vw;
-        padding-right: 0.5vw;
-        min-height: 79vh; /* min height to show content through entire page with no scroll, likely never to come up in practice */}
-
-/* sidebar (left) menu */
-.sidenav { position: -webkit-sticky;
-           position: sticky;
-           z-index: 1;
-           top: 0%;
-           overflow-x: hidden;
-           flex: auto;
-           padding-top: 14px; }
-
-.sidenav a, .sidenav p { padding: 6px 8px 6px 16px;
-                         text-decoration: none;
-                         font-size: 25px;
-                         color: #e0e0e0;
-                         display: block; }
-
-.sidenav p { margin: 0px; }
-
-.sidenav a:hover { color: #e0e0e0;
-                   font-size: 2rem; }
-
-.sidenav .sublink { font-size: 18px; }
-
-.sidenav .sublink:hover { font-size: 1.5rem; }
-
-.linkicons { display: flex;
-             flex-direction: row;
-             justify-content: center;
-             padding-top: 25px; }
 
 /* visitor counter */
 :where(*, *::after, *::before) { box-sizing: border-box; }
@@ -125,7 +305,7 @@ a:visited { color: #7022B5; }
 .viscount { width: 80%;
             margin: auto;
             text-align: center;
-            padding-top: 8px; }
+            padding-top: 2vh; }
 
 /* FAQs */
 .toc { display: block;
@@ -137,54 +317,54 @@ a:visited { color: #7022B5; }
              text-decoration: none; }
 
 .answer { background: #404040;
-          padding: 6px;
+          padding: 0.5vw;
           border: 1px solid #e0e0e0; }
 
 .return { font-size: 0.9rem; }
 
-.quote { font-size: 0.95rem;
+.quote { font-size: 0.925rem;
          color: #d3d3d3; 
-         padding-top: 10px;
-         padding-bottom: 10px; }
+         padding-top: 0.75vh;
+         padding-bottom: 0.75vh; }
 
 /* Front Page */
 .exhibbox { background-color: #e0e0e0;
             border-radius: 10px;
             border-color: #000000;
             text-align: center;
-            padding-top: 10px; }
+            padding-top: 0.5vh;
+            height: 100%; }
 
 .allexhibs { border: 2px solid #e0e0e0;
              border-radius: 5px;
-             margin-top: 10px;
-             margin-bottom: 10px; }
+             margin-top: 0.5vh;
+             margin-bottom: 0.5vh; }
 
 .exhibgrid { display: grid;
              grid-template-columns: repeat(3, 1fr);
-             grid-template-rows: repeat(1, 1fr);
-             gap: 10px;
-             margin: 0px 10px 0px 10px; }
+             grid-auto-rows: 1fr;
+             gap: 0.75vw;
+             margin: 0px 10px 2.5vh 10px; }
 
 .flipnum { background-color: #e0e0e0;
            border-radius: 5px;
            padding: 0px 5px 0px 5px; }
 
-.counter { margin-top: 5px;
+.counter { margin-top: 0.5vh;
            font-family: Arial, Helvetica, sans-serif;
            font-weight: bold;
            color: #000000;
-           font-size: 2em;
+           font-size: 2rem;
            text-align: center;
            letter-spacing: -2px; }
 
 .articlebox { flex-grow: 1;
               border: 1px solid #e0e0e0;
-              padding-left: 5px;
-              padding-right: 5px;
+              padding-left: 0.5vw;
+              padding-right: 0.5vw;
               border-radius: 5px; }
 
 /* articles */
-
 .headimg { width: 100%;
            height: 100%;
            object-fit: contain;
@@ -193,5 +373,56 @@ a:visited { color: #7022B5; }
 
 .arthead { width: 90%;
            margin: auto;
-           margin-top: 10px;
-           margin-bottom: 10px; }
+           margin-top: 0.75vh;
+           margin-bottom: 0.75vh; }
+
+/* timeline */
+section {
+	display: flex;
+	align-items: flex-start;
+	gap: 2vw;
+     padding: 0 0.25vw 2rem 0.25vw;
+}
+
+.tlentry {
+display: flex;
+	flex-direction: column;
+}
+
+article {
+	display: flex;
+	gap: 2vw;
+	width: 100%;
+}
+	
+aside {
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+}
+
+.dot {
+	--size: .5rem;
+	width: var(--size);
+	height: var(--size);
+	margin: calc((1rem - var(--size))/2);
+	border-radius: 50%;
+	background-color: #e0e0e0;
+	flex-grow: 0;
+}
+
+.line {
+	flex-grow: 1;
+	margin: 8px 0;
+	width: 3px;
+	background-color: #e0e0e0;
+}
+
+.section-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.credit {
+     font-size: 0.8rem;
+}

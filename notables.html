@@ -8,14 +8,14 @@
         <TITLE>Notable Screensavers</TITLE>
     </HEAD>
     <BODY>
-        <!-- Welcome header -->
+        <!-- Welcome header (desktop/tablet) -->
         <DIV class="header">
-            <A href="/index.html" style="padding-right:5px; align-self:center;"><IMG src="/assets/toaster.png" alt="A flying toaster facing right." width="48" height="48" style="transform:scaleX(-1)"></A>
+            <A href="/index.html" style="padding-right:0.5vw; align-self:center;"><IMG src="/assets/toaster.png" alt="A flying toaster facing right." width="48" height="48" style="transform:scaleX(-1)"></A>
             <DIV style="flex-direction:column; width:100%;">
                 <A>Welcome to the...<BR></A>
-                <A style="font-size:2em;"><I><B>Screensaver Museum</B></I></A>
+                <A style="font-size:2rem;"><I><B>Screensaver Museum</B></I></A>
             </DIV>
-            <A id="output" style="font-size:0.9em; align-self:flex-end; white-space:nowrap;"></A>
+            <A id="output" style="font-size:0.9rem; align-self:flex-end; white-space:nowrap;"></A>
             <!-- Chooses random phrase for header. TO DO: store outside of html -->
             <SCRIPT>  
                 const msgs = ['Saving the world one screen at a time.', 'On Mighty Toaster Wings!', 'Traversing the 3D Maze.', 'Screensavers rule :)', 'Where would you like to go today?', 'Screensavers are awesome!', 'The Ultimate Screensaver Collection', 'Save your monitor screen!', 'Hoping for a corner bounce.', 'The Best Classic & Retro Screensavers'];
@@ -24,16 +24,53 @@
                 outputElement.innerHTML = curMsg;
             </SCRIPT>  
         </DIV>
+        <!-- mobile header -->
+        <DIV class="topbar">
+            <SPAN onclick="openNav()" style="margin-left:1vw; font-size:4vh;">&#9776;</SPAN>
+            <SPAN style="margin-right:1vw;">
+                <!-- <IMG src="/assets/toaster.png" alt="A flying toaster facing right." height="auto" width="auto" style="transform:scaleX(-1); max-height:4.5vh;"> -->
+                <A style="font-size:2.5vh;"><I><B>Screensaver Museum</B></I></A>
+            </SPAN>
+        </DIV>
+        <SCRIPT>
+            function openNav() {
+            document.getElementById("mytopnav").style.width = "65%";
+            }
+
+            function closeNav() {
+            document.getElementById("mytopnav").style.width = "0";
+            }
+        </SCRIPT>
+        <!-- mobile nav -->
+        <DIV id="mytopnav" class="topnav">
+            <SPAN onclick="closeNav()" style="font-size:4.5vh; margin-left:1vw;">&#215;</SPAN>
+            <A href="/index.html" style="padding-top:1.5vh;">Home</A>
+            <A href="/articles.html">Articles</A>
+            <P>Exhibits&emsp;&#9660;</P>
+            <A class="sublink" href="/timeline.html">&emsp;Timeline</A>
+            <A class="sublink" href="/notables.html">&emsp;Notable Screen&shy;savers</A>
+            <A class="sublink" href="/collection.html">&emsp;In the Collec&shy;tion</A>
+            <P>About&emsp;&#9660;</P>
+            <A class="sublink" href="/about.html">&emsp;About the Project</A>
+            <A class="sublink" href="/faqs.html">&emsp;FAQs</A>
+            <A href="/sotdarchive.html" style="font-size:1.1rem; margin-top:1vh;">SOTD archive</A>
+            <DIV class="linkicons">
+                <A href="https://bsky.app/profile/screensavermuseum.neocities.org" target="_blank" rel="noopener noreferrer"><IMG src="/assets/bskylogo.png" alt="The Bluesky logo." width="32" height="32"></A>
+                <A href="https://www.youtube.com/@ScreensaverMuseum" target="_blank" rel="noopener noreferrer"><IMG src="/assets/ytlogo.png" alt="The YouTube logo." width="32" height="32"></A>
+                <A href="https://archive.org/details/@screensaver_museum" target="_blank" rel="noopener noreferrer"><IMG src="/assets/archivelogo.png" alt="The Internet Archive logo." width="32" height="32"></A>
+            </DIV>
+        </DIV>    
+        <!-- three content bars (desktop/tablet) or just main content (mobile) -->
         <DIV class="content">
             <!-- Left-hand nav bar (contents and links) -->
-            <DIV style="background-color:#00000095; width:18.75%;">
+            <DIV class="sidebar">
                 <DIV class="sidenav">
-                    <A href="/index.html" style="padding-top:0px;">Home</A>
+                    <A href="/index.html" style="padding-top:0;">Home</A>
                     <A href="/articles.html">Articles</A>
                     <P>Exhibits&emsp;&#9660;</P>
                     <A class="sublink" href="/timeline.html">&emsp;Timeline</A>
-                    <A class="sublink" href="/notables.html">&emsp;Notable Screensavers</A>
-                    <A class="sublink" href="/collection.html">&emsp;In the Collection</A>
+                    <A class="sublink" href="/notables.html">&emsp;Notable Screen&shy;savers</A>
+                    <A class="sublink" href="/collection.html">&emsp;In the Collect&shy;ion</A>
                     <P>About&emsp;&#9660;</P>
                     <A class="sublink" href="/about.html">&emsp;About the Project</A>
                     <A class="sublink" href="/faqs.html">&emsp;FAQs</A>
@@ -51,13 +88,13 @@
                 <DIV style="text-align:center;"><IMG src="https://web.archive.org/web/20091026201427/http://au.geocities.com/queens_park_ipswich/construction.gif" alt="Under Construction gif" width="90%"></DIV>
             </DIV>
             <!-- Right-hand sidebar (SOTD and archive link) -->
-            <DIV style="width:18.75%; background-color:#00000095;">
+            <DIV class="sidebar">
                 <DIV style="position:-webkit-sticky; position:sticky; top:0%;">
-                    <H3 style="padding:8px; padding-top:14px; margin:0px;">Screensaver of the Day!</H3>
+                    <H3 style="padding:0.5vw; padding-top:2.5vh; margin:0;">Screensaver of the Day!</H3>
                     <!-- Embeds latest screensaver of the day bluesky post -->
                     <SCRIPT type="module" src="https://cdn.jsdelivr.net/npm/bsky-embed/dist/bsky-embed.es.js" async></SCRIPT>
                     <BSKY-EMBED username="screensavermuseum.neocities.org" filter="posts_with_video" mode="dark" limit="1" custom-styles-file="/bskyembed.css"></BSKY-EMBED>
-                    <P style="font-size:0.75em; padding-left:8px;"><A href="/sotdarchive.html" style="color:#e0e0e0; text-align:right;"><I>Archive</I></A></P>
+                    <P style="font-size:0.75rem; padding-left:0.5vw;"><A href="/sotdarchive.html" style="color:#e0e0e0; text-align:right;"><I>Archive</I></A></P>
                 </DIV>
             </DIV>
         </DIV>

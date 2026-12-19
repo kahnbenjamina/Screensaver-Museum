@@ -6,7 +6,7 @@ img.rounded-full { display: none; }
 
 .whitespace-pre-wrap { word-wrap: break-word;
                        font-family: 'Courier New', Courier, monospace;
-                       font-size: 0.9em; }
+                       font-size: 0.9rem; }
 
 .text-ellipsis { display: none; }
 
@@ -15,4 +15,4 @@ img.rounded-full { display: none; }
 .border-b { border-bottom-width: 0px; }
 
 .p-4 { padding: 0;
-       padding-left: 8px; }
+       padding-left: 0.5vw; }
